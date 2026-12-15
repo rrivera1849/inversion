@@ -1,0 +1,14 @@
+name: Tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --frozen --all-extras --python 3.12
+      - run: uv run --no-sync ruff check src examples tests
+      - run: uv run --no-sync python -m pytest -q
+      - run: uv build --wheel

@@ -1,0 +1,40 @@
+{
+  "code": "https://github.com/rrivera1849/inversion",
+  "doi": "10.18653/v1/2025.findings-acl.227",
+  "arxiv": "2410.21637",
+  "default": "reviews",
+  "models": {
+    "reviews": {
+      "id": "rrivera1849/invert-paraphrase-reviews",
+      "revision": "9fa02c2644dab655970d449506c275bf883b4730",
+      "domain": "RAID movie reviews",
+      "source": "machine"
+    },
+    "reddit": {
+      "id": "rrivera1849/invert-paraphrase-reddit",
+      "revision": "18bffa8138ad3409d8fe890f3d2bb39678cad95f",
+      "domain": "Reddit",
+      "source": "machine"
+    },
+    "reddithuman": {
+      "id": "rrivera1849/invert-paraphrase-reddithuman",
+      "revision": "a2c1b934a724b1eb0a1522688dacb11950735a8e",
+      "domain": "Reddit",
+      "source": "human"
+    },
+    "abstracts": {
+      "id": "rrivera1849/invert-paraphrase-abstracts",
+      "revision": "c86a9ee0c4514bec7089cdf2a40d76dfc71ed4ee",
+      "domain": "RAID scientific abstracts",
+      "source": "machine"
+    }
+  },
+  "base": {
+    "id": "mistralai/Mistral-7B-v0.3",
+    "revision": "caa1feb0e54d415e2df31207e5f4e273e33509b1"
+  },
+  "ranker": {
+    "id": "rrivera1849/LUAR-CRUD",
+    "revision": "8b36ce7f289ee91900a7dff0eaccf5cdca745ab1"
+  }
+}

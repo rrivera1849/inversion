@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use these models or the inversion method, please cite the ACL Findings paper."
+type: software
+license: MIT
+title: Paraphrase Inversion
+version: 0.1.0
+repository-code: https://github.com/rrivera1849/inversion
+authors:
+  - family-names: Rivera Soto
+    given-names: Rafael Alberto
+preferred-citation:
+  type: conference-paper
+  title: Mitigating Paraphrase Attacks on Machine-Text Detection via Paraphrase Inversion
+  authors:
+    - family-names: Rivera Soto
+      given-names: Rafael Alberto
+    - family-names: Chen
+      given-names: Barry Y.
+    - family-names: Andrews
+      given-names: Nicholas
+  collection-title: "Findings of the Association for Computational Linguistics: ACL 2025"
+  year: 2025
+  start: 4421
+  end: 4433
+  doi: 10.18653/v1/2025.findings-acl.227
+  url: https://aclanthology.org/2025.findings-acl.227/
